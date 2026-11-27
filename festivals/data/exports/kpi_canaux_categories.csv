@@ -1,0 +1,17 @@
+﻿canal_vente,categorie_billet,nb_transactions,ca_brut,ca_valide,billets_total,billets_valides,prix_moyen_valide
+Partenaire,VIP,382,57975.0,45900.0,773,612,75.0
+Application,VIP,369,52200.0,45825.0,696,611,75.0
+Web,VIP,360,50475.0,43425.0,673,579,75.0
+Point de vente,VIP,353,50850.0,42600.0,678,568,75.0
+Application,Pass journée,396,36576.0,30912.0,762,644,48.0
+Partenaire,Pass journée,388,35376.0,30624.0,737,638,48.0
+Web,Pass journée,393,34656.0,29760.0,722,620,48.0
+Point de vente,Pass journée,325,30624.0,25824.0,638,538,48.0
+Point de vente,Standard,379,24113.0,20434.0,751,638,32.03
+Web,Standard,391,24127.0,19530.0,758,612,31.91
+Application,Standard,356,21995.0,19037.0,682,589,32.32
+Partenaire,Standard,341,21409.0,18009.0,674,567,31.76
+Point de vente,Réduit,385,15182.0,12338.0,759,618,19.96
+Partenaire,Réduit,375,14662.0,12038.0,736,603,19.96
+Application,Réduit,368,14188.0,11850.0,711,595,19.92
+Web,Réduit,374,14574.0,11816.0,733,595,19.86

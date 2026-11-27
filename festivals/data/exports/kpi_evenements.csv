@@ -1,0 +1,13 @@
+﻿id_evenement,nom_evenement,categorie_evenement,date_debut,date_fin,id_lieu,nom_lieu,ville,region,statut_ref_lieu,capacite_max,capacite_site,nb_transactions,nb_ventes_uniques,ca_brut,ca_valide,billets_total,billets_valides,billets_annules,billets_rembourses,panier_moyen_valide,taux_annulation_remboursement,taux_remplissage_pct
+E001,Nuits Sonores du Nord,Musique,2026-06-12,2026-06-14,L001,Parc des Rives,Lille,Hauts-de-France,ok,3000,4000.0,506,506,43952.0,37445.0,1007,856,76,51,43.74,12.61,28.53
+E007,Roubaix Street Art,Culture,2026-08-08,2026-08-09,L007,Ancienne Filature,Roubaix,Hauts-de-France,ok,1200,1400.0,536,536,44918.0,36417.0,1024,825,119,63,44.14,17.77,68.75
+E005,Nantes Manga Fest,Culture,2026-07-17,2026-07-19,L005,Parc des Expositions,Nantes,Pays de la Loire,ok,3500,4200.0,511,511,43766.0,36417.0,992,827,70,78,44.04,14.92,23.63
+E013,Festival Hors Cadre,Culture,2026-09-18,2026-09-19,L999,,,,lieu_inconnu,900,,513,513,43765.0,36398.0,1039,851,105,54,42.77,15.3,94.56
+E004,Bordeaux en Scène,Spectacle vivant,2026-07-10,2026-07-12,L004,Esplanade du Canal,Bordeaux,Nouvelle-Aquitaine,ok,2200,2600.0,471,471,41040.0,36175.0,931,810,64,47,44.66,11.92,36.82
+E010,Festival Méditerranée,Culture,2026-09-04,2026-09-06,L003,Docks du Port,Marseille,Provence-Alpes-Côte d'Azur,ok,3200,3500.0,507,507,43281.0,35899.0,1002,823,103,56,43.62,15.87,25.72
+E002,Lyon Jazz en Ville,Musique,2026-06-19,2026-06-21,L002,La Grande Halle,Lyon,Auvergne-Rhône-Alpes,ok,2600,3200.0,515,515,41885.0,35092.0,962,812,78,44,43.22,12.68,31.23
+E006,Montpellier Danse,Danse,2026-08-01,2026-08-02,L006,Théâtre de Verdure,Montpellier,Occitanie,ok,1500,1800.0,462,462,38493.0,34292.0,884,776,42,43,44.19,9.62,51.73
+E009,Les Voix du Rhône,Musique,2026-08-21,2026-08-23,L002,La Grande Halle,Lyon,Auvergne-Rhône-Alpes,ok,2400,3200.0,498,498,40912.0,34167.0,937,786,75,55,43.47,13.87,32.75
+E003,Les Docks Électro,Musique,2026-07-03,2026-07-04,L003,Docks du Port,Marseille,Provence-Alpes-Côte d'Azur,ok,2800,3500.0,491,491,40914.0,33453.0,953,790,73,71,42.35,15.11,28.21
+E008,Lille Comedy Week,Humour,2026-08-14,2026-08-16,L001,Parc des Rives,Lille,Hauts-de-France,ok,1800,4000.0,463,463,39662.0,33377.0,889,742,76,55,44.98,14.74,41.22
+E011,Nantes Photo Days,Exposition,2026-09-11,2026-09-20,L005,Parc des Expositions,Nantes,Pays de la Loire,ok,2800,4200.0,462,462,36394.0,30790.0,863,729,61,59,42.24,13.9,26.04

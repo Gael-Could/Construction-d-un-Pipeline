@@ -1,0 +1,9 @@
+﻿region_libelle,ville_libelle,id_lieu,lieu_libelle,statut_ref_lieu,nb_evenements,nb_transactions,ca_brut,ca_valide,billets_total,billets_valides
+Hauts-de-France,Lille,L001,Parc des Rives,ok,2,969,83614.0,70822.0,1896,1598
+Provence-Alpes-Côte d'Azur,Marseille,L003,Docks du Port,ok,2,998,84195.0,69352.0,1955,1613
+Auvergne-Rhône-Alpes,Lyon,L002,La Grande Halle,ok,2,1013,82797.0,69259.0,1899,1598
+Pays de la Loire,Nantes,L005,Parc des Expositions,ok,2,973,80160.0,67207.0,1855,1556
+Hauts-de-France,Roubaix,L007,Ancienne Filature,ok,1,536,44918.0,36417.0,1024,825
+lieu_inconnu,lieu_inconnu,L999,L999,lieu_inconnu,1,513,43765.0,36398.0,1039,851
+Nouvelle-Aquitaine,Bordeaux,L004,Esplanade du Canal,ok,1,471,41040.0,36175.0,931,810
+Occitanie,Montpellier,L006,Théâtre de Verdure,ok,1,462,38493.0,34292.0,884,776
